@@ -2,6 +2,8 @@
 
 A Salesforce solution for **Meridian National Bank** (fictional) that takes a personal loan from walk-in enquiry to disbursement: one record per application, automatic eligibility scoring, document checklists, two-level approvals, SLA escalation and branch analytics.
 
+Full problem statement, objectives, epics and user stories: [docs/Problem_Statement.md](docs/Problem_Statement.md)
+
 ## The business problem
 
 Personal loans at the bank were run on email, Excel and paper files:
